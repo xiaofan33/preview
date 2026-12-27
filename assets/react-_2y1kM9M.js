@@ -1,0 +1,1 @@
+import{mt as e}from"./index-BnMsWzYe.js";var t=e();function n(){return t.jsx(t.Fragment,{children:`三国华容道`})}export{n as default};
