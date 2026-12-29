@@ -1,1 +1,0 @@
-import{n}from"./rolldown-runtime-Dl_DZoUm.js";import{K as t,Ot as e,q as r}from"./index-Cxmo18CU.js";var i=n(e(),1);function a(n,e){let a=i.useRef(n),o=r(e);t(()=>{a.current!==n&&o(a.current),a.current=n},[n,o])}export{a as t};
