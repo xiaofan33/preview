@@ -1,0 +1,1 @@
+import{lt as e}from"./index-CRC0ybgf.js";function t(t){return e(t.defaultTagName??`div`,t,t)}export{t};

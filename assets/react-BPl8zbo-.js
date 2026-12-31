@@ -1,0 +1,1 @@
+import{ot as e}from"./index-CRC0ybgf.js";var t=e();function n({className:e}){return t.jsx(`div`,{className:e,children:`斗兽棋`})}export{n as default};
