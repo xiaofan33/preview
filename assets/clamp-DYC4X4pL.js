@@ -1,0 +1,1 @@
+import{r}from"./rolldown-runtime-BLXQ4ufn.js";import{St as t}from"./index-BtP3PT7P.js";var n=r(t(),1),e=n.createContext(void 0),i={disableStyleElements:!1};function a(){return n.useContext(e)??i}function o(r,t=-(2**53-1),n=2**53-1){return Math.max(t,Math.min(r,n))}export{a as n,o as t};

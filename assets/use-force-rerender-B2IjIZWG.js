@@ -1,1 +1,0 @@
-import{r}from"./rolldown-runtime-BLXQ4ufn.js";import{un as t}from"./index-CSwJgKoG.js";var n=r(t(),1);function e(){let[,r]=n.useState({});return n.useMemo(()=>function(t,n){return(...e)=>{let i;try{i=t(...e)}catch(t){throw r({}),t}return(!n||n(i))&&r({}),i}},[])}export{e as t};
