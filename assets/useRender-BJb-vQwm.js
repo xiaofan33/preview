@@ -1,0 +1,1 @@
+import{lt as e}from"./index-jwA6a1sQ.js";function t(t){return e(t.defaultTagName??`div`,t,t)}export{t};

@@ -1,0 +1,1 @@
+import{ot as e}from"./index-jwA6a1sQ.js";var t=e();function n({className:e}){return t.jsx(`div`,{className:e,children:`康威生命游戏`})}export{n as default};

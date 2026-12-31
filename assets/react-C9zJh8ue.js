@@ -1,0 +1,1 @@
+import{ot as e}from"./index-jwA6a1sQ.js";var t=e();function n({className:e}){return t.jsx(`div`,{className:e,children:`独立钻石`})}export{n as default};
